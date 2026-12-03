@@ -1,0 +1,1 @@
+document.getElementById('regForm').addEventListener('submit', function(event){event.preventDefault();document.getElementById('formMessage').textContent='Form validated successfully! (Demo only — no data is sent.)';});

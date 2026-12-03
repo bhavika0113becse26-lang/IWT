@@ -1,0 +1,1 @@
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('status').textContent='Thank you! Your demo message has been validated.';e.target.reset();});

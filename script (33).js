@@ -1,0 +1,1 @@
+document.getElementById('dashboardBtn').addEventListener('click',()=>document.getElementById('dashboardMessage').textContent='Dashboard opened successfully!');document.getElementById('feedbackForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('feedbackMessage').textContent='Thank you for your feedback!';});

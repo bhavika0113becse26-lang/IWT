@@ -1,0 +1,15 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;line-height:1.6;background:#f3f6fb;color:#263238}
+header{background:#173b68;color:#fff;text-align:center;padding:32px 18px}header p{margin:6px 0}
+nav{background:#102b4c;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;position:sticky;top:0}
+nav a{color:white;text-decoration:none;padding:8px 13px;border-radius:5px}nav a:hover,nav a:focus{background:#315f91}
+main{width:min(1100px,92%);margin:26px auto}section,.panel,.card,article{background:white;border-radius:10px;padding:22px;margin:16px 0;box-shadow:0 2px 9px #18365312}
+h1,h2,h3{line-height:1.25}h2{color:#173b68}a{color:#1769aa}button,.button{background:#1769aa;color:#fff;border:0;padding:11px 18px;border-radius:6px;cursor:pointer;text-decoration:none;display:inline-block}button:hover,.button:hover{background:#104b7b}
+input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid #aebdca;border-radius:5px;margin:5px 0 12px}
+label{font-weight:bold}fieldset{border:1px solid #ccd6df;border-radius:7px;margin:14px 0;padding:14px}input[type=radio],input[type=checkbox]{width:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{margin:0}.muted{color:#5b6874}
+table{width:100%;border-collapse:collapse;background:white}th,td{padding:10px;border:1px solid #cbd5df;text-align:left}th{background:#173b68;color:white}
+img,video{max-width:100%;height:auto;border-radius:8px}footer{background:#102b4c;color:white;text-align:center;padding:18px;margin-top:30px}
+.notice{padding:12px;background:#e8f2ff;border-left:4px solid #1769aa;border-radius:5px}
+@media(max-width:600px){header{padding:24px 12px}main{width:94%}section,.panel{padding:16px}nav{position:static}}
+
+.menu{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}.menu article{flex:1 1 220px;max-width:320px}.menu article:hover{transform:translateY(-4px)}
